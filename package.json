@@ -11,6 +11,7 @@
     "dev": "node --env-file-if-exists=.env.local scripts/dev.cjs"
   },
   "dependencies": {
-    "@vercel/analytics": "^2.0.1"
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1"
   }
 }

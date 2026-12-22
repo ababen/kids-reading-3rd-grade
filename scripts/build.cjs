@@ -5,3 +5,5 @@ for (const file of ['index.html', 'app.js', 'cloud.js', 'stories.js', 'style.css
 }
 // Copy node_modules/@vercel/analytics/dist to public for module import
 fs.cpSync('node_modules/@vercel/analytics/dist', 'public/node_modules/@vercel/analytics/dist', { recursive: true });
+// Copy node_modules/@vercel/speed-insights/dist to public for module import
+fs.cpSync('node_modules/@vercel/speed-insights/dist', 'public/node_modules/@vercel/speed-insights/dist', { recursive: true });
